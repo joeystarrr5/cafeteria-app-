@@ -1,6 +1,6 @@
 # University Cafeteria Management System
 
-A Java desktop application for managing a university cafeteria: students browse the menu, place orders and earn loyalty points, while staff manage orders, the menu and reports. The project ships with **two front ends** (a console app and a Swing GUI) that share one business-logic core.
+A Java desktop application for managing a university cafeteria: students browse the menu, place orders and earn loyalty points, while staff manage orders, the menu and reports. The project ships with **two front ends** (a console app and a Swing GUI) that share one business-logic core. 
 
 ## Features
 
